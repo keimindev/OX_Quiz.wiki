@@ -1,1 +1,1 @@
-# [Home](https://github.com/keimindev/OX_Quiz/wiki/%E2%AD%95%EF%B8%8F%E2%9D%8C-Quiz-wiki)
+# [Home](https://github.com/keimindev/OX_Quiz/wiki)
