@@ -1,1 +1,1 @@
-# Home
+# [Home](https://github.com/keimindev/OX_Quiz/wiki)
