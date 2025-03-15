@@ -7,3 +7,4 @@ My first project was made for fun after studying on my own, as I wanted to share
 
 ## Log
 - [25.03.08](https://github.com/keimindev/OX_Quiz/wiki/25.03.08-Ready-for-the-reboot!) 
+- [25.03.15] (https://github.com/keimindev/OX_Quiz/wiki/25.03.15-Deployment-Failure-%E2%80%90-build:command)
